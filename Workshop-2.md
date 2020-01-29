@@ -13,7 +13,7 @@
 
 ### Zadanie 3:
 
-* 	Utwórz zmieną **title ** jako tytuł formularza, następnie utwórz **computed properties**, który przekształci tytuł formularza na wielkie litery.
+* 	Utwórz zmieną **title** jako tytuł formularza, następnie utwórz **computed properties**, który przekształci tytuł formularza na wielkie litery.
 
 * 	Utwórz computed properties, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie. Następnie użyk tego **computed properties** w templacie.
 
