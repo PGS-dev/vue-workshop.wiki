@@ -9,7 +9,16 @@
 
 ### Zadanie 2:
 
-* 	Utwórz komponent **MyButton** i wykorzystaj go w formularzu dodawania pracownika.
+* 	Utwórz komponent **MyButton** dodaj metodę, która wywoła się na event click i wyświetli tekst w consoli.
+
+### Zadanie 3:
+
+* 	Utwórz computed properties, przekształci tytuł formularz na wielkie litery.
+
+* 	Utwórz computed properties, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie.
+
+
+
 
 
 
