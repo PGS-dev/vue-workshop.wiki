@@ -15,7 +15,7 @@
 
 * 	Utwórz zmieną **title** jako tytuł formularza, następnie utwórz **computed properties**, który przekształci tytuł formularza na wielkie litery.
 
-* 	Utwórz computed properties, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie. Następnie użyk tego **computed properties** w templacie.
+* 	Utwórz **computed properties**, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie (Lista jest zdefiniowana w branchu Workshop-1 w komponencie NewEmployeeForm w sekcji data). Następnie użyk tego **computed properties** w templacie.
 
 
 
