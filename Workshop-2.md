@@ -15,7 +15,7 @@
 
 * 	Utwórz zmieną **title** jako tytuł formularza, następnie utwórz **computed properties**, który przekształci tytuł formularza na wielkie litery.
 
-* 	Utwórz **computed properties**, który wyfiltruje listę **positionOptions** (Lista jest zdefiniowana w branchu Workshop-1 w komponencie NewEmployeeForm w sekcji data), żeby zostały w niej opcje zawierające **developer** w nazwie . Następnie użyj tego **computed properties** w templacie.
+* 	Utwórz **computed properties**, który wyfiltruje listę **positionOptions** (Lista jest zdefiniowana w branchu [Workshop-1](https://github.com/PGS-dev/vue-workshop/blob/Workshop-1/src/views/NewEmployeeForm.vue) w komponencie NewEmployeeForm w sekcji data), żeby zostały w niej opcje zawierające **developer** w nazwie . Następnie użyj tego **computed properties** w templacie.
 
 
 
