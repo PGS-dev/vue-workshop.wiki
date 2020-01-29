@@ -7,6 +7,8 @@
 
 * 	Utwórz komponent **NavbarItem**, który powinien wyświetlać nazwę, ikonę i przenosić na odpowiednią stronę po naciśnięciu.
 
+### Zadanie 2:
+
 * 	Utwórz komponent **MyButton.js**, jako funkcjonalny komponent i wykorzystaj go w formularzu dodawania pracownika.
 
 
