@@ -9,13 +9,13 @@
 
 ### Zadanie 2:
 
-* 	Utwórz komponent **MyButton** dodaj metodę, która wywoła się na event click i wyświetli tekst w consoli.
+* 	Utwórz komponent **MyButton** dodaj metodę, która wywoła się na event **click **i wyświetli tekst w consoli.
 
 ### Zadanie 3:
 
-* 	Utwórz computed properties, przekształci tytuł formularz na wielkie litery.
+* 	Utwórz zmieną **title ** jako tytuł formularza, następnie utwórz **computed properties**, który przekształci tytuł formularza na wielkie litery.
 
-* 	Utwórz computed properties, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie.
+* 	Utwórz computed properties, który wyfiltruje listę **positionOptions**, żeby zostały w niej opcje zawierające **developer** w nazwie. Następnie użyk tego **computed properties** w templacie.
 
 
 
