@@ -1,8 +1,7 @@
 ## Kontynuowanie pracy nad formularzem
-1.	Dodanie komponent 'vue-multiselect' do projektu za pomocą komendy: `npm install vue-multiselect --save-dev`.
-2. Zaimportuj 'vue-multiselect' do widoku formularza dodawania nowego pracownika: `import Multiselect from 'vue-multiselect';`
-3. Zarejestruj go lokalnie.
-4. Zaimportuj style do tego komponentu poprzez dodanie nowego style na końcu pliku: `<style src="vue-multiselect/dist/vue-multiselect.min.css"></style>`
+1. Dodanie pluginu Vue Router do projektu za pomocą komendy: `npm install vue-router --save`.
+2. Utwórz plik router.js, zaimportuj vue-router i zaimplementuj podstawowy routing.
+3. Zaimportuj i zarejestruj konfiguracje router'a do instancji aplikacji.
 
 ### Zadanie 1:
 
