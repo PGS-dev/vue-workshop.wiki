@@ -7,7 +7,7 @@
 
 ### Zadanie 2:
 
-* 	Utwórz komponent **ClearButton**, jako normalny komponent SFC (*.vue). Wewnątrz komponenty na natywny listener @click (v-on:click) na tym przycisku, wyemituj do parenta event np. onClick, nastepnie na poziomie parenta (w formularzu), nasłuchując na customowy event onClick, wyczyść dane całego formularza.
+* 	Utwórz komponent **ClearButton**, jako normalny komponent SFC (*.vue). Wewnątrz komponenty na natywny listener **@click (v-on:click)** na tym przycisku, wyemituj do parenta event np. **onClick**, nastepnie na poziomie parenta (w formularzu), nasłuchując na customowy event onClick, wyczyść dane całego formularza.
 
 ### Zadanie 3:
 
