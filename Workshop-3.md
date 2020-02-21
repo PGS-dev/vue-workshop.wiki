@@ -4,5 +4,5 @@ Utwórz nowy widok np. **Employee**, umieść go w folderze **src/views/**. Doda
 
 ### Zadanie 2:
 
-Utwórz komponent **MyInput**, w taki sposób żeby mozna było na nim użyc dyrektywy **v-model**, na poziomie parenta. Dodatkowo dodaj odpowiednie propsy zeby mozna było przekazać nazwe labelki, oraz wykorzystując **inheritAttrs** i **$attrs**, zmień domyślne dziedziczenie natywnych atrybutów na element **input **i ustaw z pozoiomu parenta np. **placeholder**.
+Utwórz komponent **MyInput**, w taki sposób żeby mozna było na nim użyc dyrektywy **v-model**, na poziomie parenta. Dodatkowo dodaj odpowiednie propsy zeby mozna było przekazać nazwe labelki, oraz wykorzystując **inheritAttrs** i **$attrs**, zmień domyślne dziedziczenie natywnych atrybutów na element **input** i ustaw z pozoiomu parenta np. **placeholder**.
 
