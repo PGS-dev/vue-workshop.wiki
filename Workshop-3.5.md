@@ -6,5 +6,8 @@ Wykorzystując dwa ostatnie dodane widoki **Employee** i **Home** (lista pracown
 
 ### Zadanie 2:
 
+Wykorzystując ostatnio utworzony komponent **MyInput**, dodaj możliwość wyszukiwania dynamicznego po liście pracowników.
+Dodaj ten komponent do **Home.vue** nad tabelą pracowników. Wykorzystując poznane już **computed properties** zaimplementuj filtrowanie listy pracowników, które reaguje na wpisywaną wartość w inpucie. Filtrowanie może być po wybranych przez Ciebie polach obiektu pracownika.
+
 
 
