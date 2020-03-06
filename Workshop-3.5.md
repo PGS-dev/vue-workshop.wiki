@@ -4,7 +4,7 @@ Wykorzystując dwa ostatnie dodane widoki **Employee** i **Home** (lista pracown
   
 ### Zadanie 2:
 
-Zasymuluj pobieranie listy pracowników z **API**, przy wejściu na stronę głowną. Wykorzystaj do tego akjce z **Vuex'a**. Zaimplementuj tą akcję jako metodą asynchroniczną, uzupełnij odpowiednio **state**, a następnie pobierz dane i przekaż do wyrenderowania w **Home.vue**. Dodatkowo można też dodać **loader**, obsługiwany mutacjami z * Vuex'a, który wyświetli się podczas symulacji ładowania danych.
+Zasymuluj pobieranie listy pracowników z **API**, przy wejściu na stronę głowną. Wykorzystaj do tego akjce z **Vuex'a**. Zaimplementuj tą akcję jako metodą asynchroniczną, uzupełnij odpowiednio **state**, a następnie pobierz dane i przekaż do wyrenderowania w **Home.vue**. Dodatkowo można też dodać **loader**, obsługiwany mutacjami z **Vuex'a**, który wyświetli się podczas symulacji ładowania danych.
 
 ### Zadanie 3:
 
