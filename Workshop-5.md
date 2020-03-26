@@ -9,5 +9,5 @@
 * Utwórz komponent 'MyCheckbox', tak żeby można było użyć na nim dyrektywy 'v-model',
 * Dodaj ten komponent do logiki dynamicznego budowania formularza
 
-
+https://web.microsoftstream.com/video/bf9d76e1-bb5d-4b9f-a854-725b820645e9
 
