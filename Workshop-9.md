@@ -17,6 +17,8 @@
 #### Użyteczne linki
 * https://www.themealdb.com/api.php (Meal API)
 
+***
+
 ### Quiz App:
 
 * Użytkownik może rozpoczać quiz (zamockowana lista pytań i odpowiedzi) poprzez kliknięcie w przycisk
@@ -33,6 +35,8 @@
 * Użytkownik moze utworzyć swoje konto (zalogować się) i może zobaczyć wszystkie swoje wyniki w dashboard'zie.
 #### Użyteczne linki
 * https://opentdb.com/api_config.php (quiz api)
+
+***
 
 ### Simple Online Store
 
