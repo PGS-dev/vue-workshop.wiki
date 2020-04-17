@@ -12,6 +12,8 @@
 #### Dodatkowe funkcjonalności
 * Zalogowany uzytkownik ma dostęp do wszystkich widoków
 *  Nie zalogowany użytkownik może wyswietlić listę przepisów i podglądnąć sczegółowe dane kazdego przepisu bez możliwości jego edycji.
+* Użytkownik moze wyszukać przepis po np. nazwie posiłku
+* Użytkownik może sortować listę przepisów po poziomie trudności
 
 ### Quiz App:
 
@@ -23,3 +25,7 @@
 1.  Czas ile mu zajęło ukończenie quizu
 1.  ile udzielił poprawnych odpowiedzi
 1.  wiadomość o wyniku, czy zdał czy nie
+#### Dodatkowe funkcjonalności
+* użytkownik może dzielić się wynikiem testu w social mediach
+* Dodanie wielu testów do aplikacji, użytkownik może wybrać jeden z listy aby go rozpocząć
+* Użytkownik moze utworzyć swoje konto (zalogować się) i może zobaczyć wszystkie swoje wyniki w dashboard'zie.
