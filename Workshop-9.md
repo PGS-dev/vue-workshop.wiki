@@ -33,3 +33,19 @@
 * Użytkownik moze utworzyć swoje konto (zalogować się) i może zobaczyć wszystkie swoje wyniki w dashboard'zie.
 #### Użyteczne linki
 * https://opentdb.com/api_config.php (quiz api)
+
+### Simple Online Store
+
+* Użytkownik moze kliknać "View Products" przycisk aby zobaczyć listę produktów.
+* Użytkownik może zobaczyć karte ze szczegółami produktu takimi jak: zdjęcie, nazwa, cena, krotki opis i przycisk do wybrania tego produktu
+* Uzytkownik zobaczy wiadomość potwiedzająca dodanie produktu do koszyka
+* Użytkownik powinien widzieć cały czas przycisk "Shopping Cart", niezależnie od tego na którym jest widoku
+* Uzytkownik może przejść do widoku koszyka i zobaczyc tam liste wybranych produktów ze szczegółami: productId, nazwa, cena i ilość
+* Użytkownik moze zobaczyc całkowitą kwote zakupu
+* Użytkownik może dostosować zamówioną ilość dowolnego produktu, aby dostosować całkowitą kwotę zakupu.
+* Użytkownik może kliknąć przycisk "Place Order" na stronie koszyka, aby zakończyć zamówienie. Użytkownik zobaczy numer potwierdzenia po złożeniu zamówienia.
+* Użytkownik może kliknąć przycisk "Cancel Order" na stronie koszyka, aby anulować zamówienie. Użytkownik zobaczy liczbę produktów i całkowitą kwotę zakupu wyzerowaną.
+#### Dodatkowe funkcjonalności
+* Użytkownik może określić adres wysyłki, gdy zamówienie jest składane ze strony koszyka
+* Użytkownik może zobaczyć koszty wysyłki dodane do całkowitej kwoty zakupu
+* Użytkownik może zobaczyć podatki od sprzedaży dodane do łącznej kwoty zakupu
