@@ -29,3 +29,5 @@
 * użytkownik może dzielić się wynikiem testu w social mediach
 * Dodanie wielu testów do aplikacji, użytkownik może wybrać jeden z listy aby go rozpocząć
 * Użytkownik moze utworzyć swoje konto (zalogować się) i może zobaczyć wszystkie swoje wyniki w dashboard'zie.
+#### Użyteczne linki
+* https://opentdb.com/api_config.php
