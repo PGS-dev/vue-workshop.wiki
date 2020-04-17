@@ -18,6 +18,7 @@
 * Użytkownik moze zobaczyć 4 możliwe odpowiedzi
 * po zaznaczeniu jednej odpowiedzi, pojawia się przycisk "przejdz dalej", az do momentu zakonczenia quizu.
 * Po zakonczeniu quizu, uzytkownik moze zobaczyć nastepujące statystyki:
- -Czas ile mu zajęło ukończenie quizu
- -ile udzielił poprawnych odpowiedzi
- -wiadomość o wyniku, czy zdał czy nie
+
+1.  Czas ile mu zajęło ukończenie quizu
+1.  ile udzielił poprawnych odpowiedzi
+1.  wiadomość o wyniku, czy zdał czy nie
