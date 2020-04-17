@@ -11,3 +11,13 @@
 * Użytkownik może wyedytować już istniejący przepis, kilkająć na liście przepisów i edytując dane w formularzu.
 * Zalogowany uzytkownik ma dostęp do wszystkich widoków
 *  Nie zalogowany użytkownik może wyswietlić listę przepisów i podglądnąć sczegółowe dane kazdego przepisu bez możliwości jego edycji.
+
+### Quiz App:
+
+* Użytkownik może rozpoczać quiz (zamockowana lista pytań i odpowiedzi) poprzez kliknięcie w przycisk
+* Użytkownik moze zobaczyć 4 możliwe odpowiedzi
+* po zaznaczeniu jednej odpowiedzi, pojawia się przycisk "przejdz dalej", az do momentu zakonczenia quizu.
+* Po zakonczeniu quizu, uzytkownik moze zobaczyć nastepujące statystyki
+* * Czas ile mu zajęło ukończenie quizu
+** ile udzielił poprawnych odpowiedzi
+** wiadomość o wyniku, czy zdał czy nie
