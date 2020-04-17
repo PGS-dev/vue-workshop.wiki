@@ -14,6 +14,8 @@
 *  Nie zalogowany użytkownik może wyswietlić listę przepisów i podglądnąć sczegółowe dane kazdego przepisu bez możliwości jego edycji.
 * Użytkownik moze wyszukać przepis po np. nazwie posiłku
 * Użytkownik może sortować listę przepisów po poziomie trudności
+#### Użyteczne linki
+* https://www.themealdb.com/api.php (Meal API)
 
 ### Quiz App:
 
@@ -30,4 +32,4 @@
 * Dodanie wielu testów do aplikacji, użytkownik może wybrać jeden z listy aby go rozpocząć
 * Użytkownik moze utworzyć swoje konto (zalogować się) i może zobaczyć wszystkie swoje wyniki w dashboard'zie.
 #### Użyteczne linki
-* https://opentdb.com/api_config.php
+* https://opentdb.com/api_config.php (quiz api)
