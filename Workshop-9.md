@@ -53,3 +53,5 @@
 * Użytkownik może określić adres wysyłki, gdy zamówienie jest składane ze strony koszyka
 * Użytkownik może zobaczyć koszty wysyłki dodane do całkowitej kwoty zakupu
 * Użytkownik może zobaczyć podatki od sprzedaży dodane do łącznej kwoty zakupu
+
+***
