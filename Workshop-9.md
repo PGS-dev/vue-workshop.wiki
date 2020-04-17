@@ -17,7 +17,7 @@
 * Użytkownik może rozpoczać quiz (zamockowana lista pytań i odpowiedzi) poprzez kliknięcie w przycisk
 * Użytkownik moze zobaczyć 4 możliwe odpowiedzi
 * po zaznaczeniu jednej odpowiedzi, pojawia się przycisk "przejdz dalej", az do momentu zakonczenia quizu.
-* Po zakonczeniu quizu, uzytkownik moze zobaczyć nastepujące statystyki
-** Czas ile mu zajęło ukończenie quizu
-** ile udzielił poprawnych odpowiedzi
-** wiadomość o wyniku, czy zdał czy nie
+* Po zakonczeniu quizu, uzytkownik moze zobaczyć nastepujące statystyki:
+ -Czas ile mu zajęło ukończenie quizu
+ -ile udzielił poprawnych odpowiedzi
+ -wiadomość o wyniku, czy zdał czy nie
